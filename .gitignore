@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# LFW thumbnails: not published until the redistribution question is settled
+data/dev_images/

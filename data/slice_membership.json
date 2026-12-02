@@ -1,0 +1,4396 @@
+{
+ "cutoffs": {
+  "turned_abs_yaw_min": 0.1687472275964642,
+  "dim_brightness_max": 103.80485534667969,
+  "small_face_height_max": 0.48770472407341003
+ },
+ "detector": "mtcnn",
+ "images": {
+  "Serena_Williams_0010": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Serena_Williams_0034": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0026": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Serena_Williams_0006": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0015": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0003": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0035": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0037": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Serena_Williams_0017": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0033": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0008": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Laura_Bush_0018": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0036": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0031": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0029": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Laura_Bush_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Laura_Bush_0039": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Laura_Bush_0020": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": true
+  },
+  "Jennifer_Capriati_0015": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0039": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0040": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0020": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0019": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0023": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0031": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0013": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Jennifer_Capriati_0021": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0040": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0042": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0012": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0010": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0020": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0008": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0027": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0011": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Macapagal_Arroyo_0033": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0113": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Colin_Powell_0019": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0034": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0154": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0157": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0061": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Powell_0015": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Colin_Powell_0227": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Colin_Powell_0107": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Colin_Powell_0166": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0025": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0038": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0047": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0011": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0030": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0024": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0032": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0034": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0012": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Junichiro_Koizumi_0005": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0012": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0011": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0005": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Luiz_Inacio_Lula_da_Silva_0035": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0037": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Luiz_Inacio_Lula_da_Silva_0043": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Luiz_Inacio_Lula_da_Silva_0013": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luiz_Inacio_Lula_da_Silva_0018": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hugo_Chavez_0052": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Hugo_Chavez_0068": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hugo_Chavez_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hugo_Chavez_0023": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hugo_Chavez_0062": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Hugo_Chavez_0047": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Hugo_Chavez_0033": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Hugo_Chavez_0067": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hugo_Chavez_0031": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hugo_Chavez_0041": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Queen_Sofia_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chen_Kaige_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Janette_Husarova_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Jim_Otto_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Kalpana_Chawla_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Kalpana_Chawla_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nikki_McKibbin_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Bijan_Darvish_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Bijan_Darvish_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "John_Moe_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hubie_Brown_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Aaron_Sorkin_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Aaron_Sorkin_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Lennart_Johansson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jerry_Lewis_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Na_Na_Keum_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nate_Blackwell_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Lawrence_Roberts_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Steve_Backley_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Steve_Backley_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Geoff_Dixon_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jamie_Villafane_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jamie_Villafane_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Isabelle_Huppert_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Isabelle_Huppert_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alain_Ducasse_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Juan_Carlos_Morales_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Carolina_Moraes_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carolina_Moraes_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hisao_Oguchi_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hisao_Oguchi_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Irina_Lobacheva_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Habib_Hisham_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Michel_Duclos_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Michel_Duclos_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jan_Bjoerklund_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Catherine_Deneuve_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Catherine_Deneuve_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Eugene_Melnyk_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Patsy_Hardy_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Alfonso_Cuaron_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Timothy_Rigas_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Joan_Dangerfield_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Paul_Wilson_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_Kollar_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Prince_Rainier_III_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Stephen_Joseph_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Margaret_Okayo_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Claudia_Coslovich_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Ralph_Friedgen_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Noer_Muis_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Amy_Cotton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Robbie_Coltrane_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Dyab_Abou_Jahjah_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Donald_Hays_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chuck_Hagel_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jolanta_Kwasniewski_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jolanta_Kwasniewski_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Bolton_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Bolton_0017": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Frank_Pallone_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carla_Tricoli_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jeffrey_Archer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Jeffrey_Archer_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Rachel_Kempson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Beecher_Ray_Kirby_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Eric_Fehr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gisele_Bundchen_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gisele_Bundchen_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Andy_Griffith_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michael_Kahn_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ulrich_Kueperkoch_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gary_Bauer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rogelio_Montemayor_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Connelly_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jennifer_Connelly_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Zurab_Tsereteli_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Charles_Grassley_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Charles_Grassley_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Vladimir_Golovlyov_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Dominick_Dunne_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Sok_An_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Erik_Morales_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Erik_Morales_0003": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Nicola_Wells_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Elijan_Ingram_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Janet_Crawford_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rick_Bland_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Peter_Hillary_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Peter_Hillary_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Ellen_DeGeneres_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ellen_DeGeneres_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Patti_Lank_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Holly_Robinson_Peete_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Pierre_Gagnon_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Tonya_Payne_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Anthony_Scott_Miller_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Muhammad_Ali_0008": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Muhammad_Ali_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jean-Sebastien_Giguere_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jean-Sebastien_Giguere_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mauro_Viza_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Bryan_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "John_Gordnick_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Marc_Grossman_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Marc_Grossman_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Monica_Serra_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Andy_North_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Vanessa_Williams_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Vanessa_Williams_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Suzanne_Gaudet_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Suzanne_Gaudet_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Joe_Paterno_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Peter_Greenspun_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Robin_Cook_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Robin_Cook_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Matt_Anderson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Naoto_Kan_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Naoto_Kan_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_Byrne_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jorge_Batlle_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jorge_Batlle_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Ben_Affleck_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Ben_Affleck_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Carol_Burnett_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carol_Burnett_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Atal_Bihari_Vajpayee_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Atal_Bihari_Vajpayee_0022": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Justin_Timberlake_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Justin_Timberlake_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ron_Dittemore_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ron_Dittemore_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mika_Hakkinen_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Thomas_Enqvist_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Joerg_Haider_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Joerg_Haider_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Marco_Archer_Cardoso_Moreira_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Paul_Desmarais_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Trista_Rehn_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hernan_Crespo_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Ryan_Leaf_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Toshi_Izawa_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Pat_Burns_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Pat_Burns_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Paul_Wellstone_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Paul_Wellstone_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Joe_Darrell_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Frank_Bell_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Drew_Gooden_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Andrea_Yates_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Shane_Mosley_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Shane_Mosley_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Perri_Shaw_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Elgin_Baylor_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Julianne_Moore_0015": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Julianne_Moore_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Djabir_Said-Guerni_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Theo_Epstein_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Theo_Epstein_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Wilbert_Elki_Meza_Majino_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jean-Pierre_Raffarin_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jean-Pierre_Raffarin_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rafael_Vinoly_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Andres_Pastrana_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Shinya_Taniguchi_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sanjay_Gupta_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Cristiano_da_Matta_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "James_Cunningham_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "James_Cunningham_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Sylvester_Stallone_0009": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Sylvester_Stallone_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chin-Hui_Tsao_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Marcella_Anderson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Erika_Harold_0005": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Erika_Harold_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Kimberly_Bruckner_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alan_Mulally_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alan_Mulally_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Keith_Tyson_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Lisowski_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Dalai_Lama_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Dalai_Lama_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Kwon_Yang-sook_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Kwon_Yang-sook_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Li_Zhaoxing_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Li_Zhaoxing_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Curtis_Strange_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Gloria_Trevi_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gloria_Trevi_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Najib_al-Salhi_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Liliana_Cavani_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Pierre_Pettigrew_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Pierre_Pettigrew_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jeane_Kirkpatrick_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jean-Pierre_Bemba_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Billy_Rork_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Stephen_Keener_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Tony_Cummo_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "BB_King_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Karl-Heinz_Rummenigge_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chris_Andrews_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "James_McGreevey_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "James_McGreevey_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Chandrika_Kumaratunga_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Patrick_Stewart_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Patrick_Stewart_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carlos_Quintanilla_Schmidt_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Carlos_Quintanilla_Schmidt_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Lee_Byung-woong_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rodrigo_Borja_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rodrigo_Borja_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Franco_Cangele_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sally_Kirkland_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sally_Kirkland_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Danny_Glover_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Clark_Randt_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Carson_Palmer_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Carson_Palmer_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rainer_Gut_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Jacqueline_Obradors_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jacqueline_Obradors_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Donald_Keck_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ringo_Starr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Greg_Kinsey_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Andrei_Konchalovsky_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Fernando_Valenzuela_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Allison_Janney_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Allison_Janney_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Garry_McCoy_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Dan_Prinster_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jeffrey_Jones_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jeffrey_Jones_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Coomber_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Paul_Newman_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Tayshaun_Prince_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gary_Bald_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Sam_Mendes_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sam_Mendes_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Suzie_McConnell_Serio_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alanis_Morissette_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Andy_Graves_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Des_Brown_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Luis_Berrondo_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Kevin_James_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "William_Martin_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "William_Martin_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brad_Wilk_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eduardo_Romero_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Ataollah_Mohajerani_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sylvia_Plachy_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Sununu_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Teddy_Kollek_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Irfan_Ahmed_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Adam_Scott_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Adam_Scott_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Katherine_Harris_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Katherine_Harris_0004": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Joe_Cravens_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Hamad_Bin_Jassim_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Chung_Mong-hun_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Chung_Mong-hun_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Mufti_Mohammad_Syed_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jimmy_Iovine_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "John_Mabry_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Richard_Carl_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Joe_Finley_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Francis_Mer_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Francis_Mer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Billy_Sollie_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Billy_Sollie_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Micky_Ward_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Sohail_Abbas_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Nicolas_Eyzaguirre_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Adriana_Perez_Navarro_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jonathan_Fine_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Thomas_Wilkens_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gerald_Calabrese_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michael_Pfleger_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Philippe_Gagnon_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Scott_Wallach_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "James_Hoffa_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ross_Verba_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Michael_Lechner_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Aaron_Peirsol_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Aaron_Peirsol_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "George_Murphy_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Queen_Latifah_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Queen_Latifah_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Paula_Locke_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Jennifer_Renee_Short_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Adam_Ant_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Shaul_Mofaz_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Shaul_Mofaz_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Peter_Bacanovic_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Peter_Bacanovic_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Andy_Rooney_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ali_Khamenei_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ali_Khamenei_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carlton_Baugh_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Tommy_Amaker_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Nicolas_Escude_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nicolas_Escude_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Lauren_Hutton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Lauren_Hutton_0002": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Xiang_Liu_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gene_Keady_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Cedric_Benson_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jason_Petty_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Rupert_Grint_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Rupert_Grint_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "James_Brown_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Melissa_Manchester_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Peter_OToole_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Richard_Greenberg_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Stan_Kroenke_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Guy_Hemmings_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Guy_Hemmings_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Chuck_Finley_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Demetrin_Veal_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Yingfan_Wang_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gene_Autry_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Charlie_Coles_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Cathryn_Crawford_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Zhang_Wenkang_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Zhang_Wenkang_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Peter_Rasmussen_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Steven_Hatfill_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Steven_Hatfill_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "James_Ballenger_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Charles_Moose_0010": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Charles_Moose_0008": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Jawad_Boulus_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Georgia_Giddings_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Stephen_Silas_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Choi_Sung-hong_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Choi_Sung-hong_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Prince_William_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Prince_William_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Victor_Garber_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Franz_Beckenbauer_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Franz_Beckenbauer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ignacio_Antonio_Velasco_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Philippe_Noiret_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Philippe_Noiret_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Leah_Remini_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_Stein_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Heather_Whitestone_McCallum_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Don_Nickles_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Don_Nickles_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Steve_Redgrave_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jose_Manuel_Durao_Barroso_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jose_Manuel_Durao_Barroso_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Boris_Henry_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "William_Bulger_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "William_Bulger_0004": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Melissa_Etheridge_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Melissa_Etheridge_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Prem_Kumar_Nair_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Shingo_Katayama_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Makhdoom_Amin_Fahim_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Makhdoom_Amin_Fahim_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": true
+  },
+  "Daniel_Montgomery_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michael_Kors_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jerry_Rice_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brian_Wells_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brian_Wells_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Stella_Keitel_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ann_Veneman_0010": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ann_Veneman_0011": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eric_Rosser_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eric_Rosser_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brian_Henson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ashley_Judd_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alejandro_Lerner_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jim_Thome_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jason_Statham_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sultan_Qaboos_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Frank_Taylor_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Christian_Olsson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Bill_Parsons_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Joan_Claybrook_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Joan_Claybrook_0002": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Tom_Koenigs_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michael_Dell_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Martz_0006": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Martz_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ibrahim_Hilal_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_OReilly_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Steve_Cutler_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Robert_Gordon_Card_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "John_Ruiz_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Ruiz_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Azmi_Bishara_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Russell_Coutts_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Russell_Coutts_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Buford_Blount_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mark_Everson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Dave_Barr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Tim_Henman_0012": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Tim_Henman_0008": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Georgina_Bardach_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Marta_Dominguz_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jim_Harrick_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jim_Harrick_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Frank_Abagnale_Jr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Gerard_Kleisterlee_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Eduard_Shevardnadze_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eduard_Shevardnadze_0005": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Burnett_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nong_Duc_Manh_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ari_Bousbib_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Dieter_Holzer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Alma_Powell_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Tamara_Mowry_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Max_Mayfield_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Max_Mayfield_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eric_Christian_Olsen_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Billy_Graham_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Billy_Graham_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Selma_Phoenix_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Matt_Braker_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chang_Saio-yue_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hal_McCoy_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Osama_bin_Laden_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Osama_bin_Laden_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Aileen_Riggin_Soule_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hermando_Harton_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Johnny_Hallyday_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Pamela_Anderson_0005": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Pamela_Anderson_0003": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Mae_Jemison_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Leigh_Winchell_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_Duffey_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Cindy_Taylor_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Clifford_Etienne_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "David_Ho_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Tony_Stewart_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Tony_Stewart_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ahmed_Ibrahim_Bilal_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Brady_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Brady_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Monique_Ferreira_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Stockton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Stockton_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mikhail_Gorbachev_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mikhail_Gorbachev_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Iva_Majoli_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Iva_Majoli_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sally_Field_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sally_Field_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Frank_Keating_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michelle_Yeoh_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michelle_Yeoh_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ilan_Goldfajn_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Bob_Beauprez_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bob_Beauprez_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "James_Roberts_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Al_Cardenas_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chuck_Bednarik_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Madge_Overhouse_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Ramon_Delgado_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Fatmir_Limaj_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Carlos_Salinas_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Jack_Valenti_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Karen_Mok_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Karen_Mok_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Ira_Einhorn_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Lee_Nam-shin_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sheila_Wellstone_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Sheila_Wellstone_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Robert_Korzeniowski_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Miguel_Hakim_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Rob_Schneider_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Rob_Schneider_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Justin_Wilson_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Yekaterina_Guseva_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mark_Butcher_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Gilles_Panizzi_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "George_Voinovich_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "George_Voinovich_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Shoshana_Johnson_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Pat_Summerall_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Dennis_Franchione_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Tom_Kelly_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nick_Cassavetes_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jacques_Kallis_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Paul_Burrell_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Paul_Burrell_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sachiko_Yamada_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sachiko_Yamada_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Doug_Christie_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Don_Matthews_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Claudine_Farrell_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ryan_Newman_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Qazi_Afzal_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Jean-Patrick_Nazon_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Olympia_Dukakis_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sachin_Tendulkar_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Courtney_Cox_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Clemente_de_la_Vega_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Elinor_Caplan_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Elinor_Caplan_0002": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Stella_McCartney_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alejandro_Fernandez_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Bob_Iger_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "David_Hasselhoff_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michelangelo_Antonioni_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Rey_Sanchez_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Mike_Helton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Helton_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Michael_Shane_Jolly_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Jon_Gruden_0005": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Jon_Gruden_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nick_Markakis_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hilary_McKay_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Larry_Bowa_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Larry_Bowa_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Kevin_Hearn_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Andy_Lau_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Micah_Knorr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Marco_Pantani_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Diego_Diego_Lerman_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Gianni_Agnelli_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Marcelo_Bielsa_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Helen_Darling_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Len_Jenoff_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Len_Jenoff_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Miguel_Angel_Rodriguez_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Joe_Crede_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Mamdouh_Habib_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Fernando_Henrique_Cardoso_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Fernando_Henrique_Cardoso_0007": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hunter_Bates_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Steve_Avery_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Banko_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Banko_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Buzz_Hargrove_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Easley_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ana_Palacio_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ana_Palacio_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Sarah_Canale_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Astrid_Betancourt_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ian_Huntley_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Gonzalo_Sanchez_de_Lozada_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Gonzalo_Sanchez_de_Lozada_0011": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nathalie_Dechy_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ken_Watanabe_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ken_Watanabe_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jacques_Rogge_0007": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jacques_Rogge_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "John_Reilly_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "John_Reilly_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Meg_Wakeman_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Vaclav_Klaus_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Vaclav_Klaus_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Oscar_Bolanos_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eddie_Fenech_Adami_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Peter_Albertsen_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Graeme_Smith_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Catherine_Donkers_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Ronald_Reagan_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ronald_Reagan_0003": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eddie_Jordan_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Robert_Lee_Yates_Jr_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Khalid_Khannouchi_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Carey_Lowell_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Zach_Safrin_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Lucy_Liu_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Lucy_Liu_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Chanda_Rubin_0004": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Chanda_Rubin_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Morgan_Fairchild_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Hubert_Green_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Billy_Bob_Thornton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Randy_Brown_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Zakia_Hakki_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Nancy_Sinatra_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nancy_Sinatra_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Howard_0019": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "John_Howard_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Bernard_Law_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bernard_Law_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Greg_Hodge_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Howard_Stringer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Dana_Vollmer_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jack_Straw_0026": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jack_Straw_0011": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Kim_Dong-hwa_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Pat_Riley_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Saparmurat_Niyazov_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Saparmurat_Niyazov_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Megawati_Sukarnoputri_0010": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Megawati_Sukarnoputri_0032": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Jim_Leach_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Farrell_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Colin_Farrell_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Terry_Lynn_Barton_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Orlando_Bloom_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Orlando_Bloom_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hans-Christian_Schmid_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Caio_Blat_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Henry_Hilow_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Peter_Schultz_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eric_Vigouroux_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Chris_Thomas_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_McBride_0010": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Bill_McBride_0009": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Fred_Funk_0002": {
+   "turned": true,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Fred_Funk_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Hector_Grullon_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Arnold_Palmer_0003": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Arnold_Palmer_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Nadine_Vinzens_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Nadine_Vinzens_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Ben_Betts_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Travis_Rudolph_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Habib_Rizieq_0004": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Habib_Rizieq_0003": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": true
+  },
+  "Bobo_Balde_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nicola_Bono_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Jessica_Brungo_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Thomas_Mesereau_Jr_0001": {
+   "turned": true,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mark_Philippoussis_0006": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mark_Philippoussis_0005": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Grant_Hackett_0005": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Grant_Hackett_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brian_Heidik_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Brian_Heidik_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Shania_Twain_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Nizar_Trabelsi_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Alberto_Fujimori_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Alberto_Fujimori_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Julio_Cesar_Chavez_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Angela_Lansbury_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": false
+  },
+  "Angela_Lansbury_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Juljia_Vysotskij_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Sigourney_Weaver_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Miller_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Mike_Miller_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Glen_Clark_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": true
+  },
+  "Raaf_Schefter_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Elijah_Wood_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Elijah_Wood_0002": {
+   "turned": false,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Eddy_Merckx_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Eddy_Merckx_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  },
+  "Hunter_Kemper_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Bill_Richardson_0001": {
+   "turned": true,
+   "dim": true,
+   "small face": false,
+   "several faces": false
+  },
+  "Miguel_Jimenez_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Nick_Price_0001": {
+   "turned": false,
+   "dim": true,
+   "small face": true,
+   "several faces": false
+  },
+  "Beth_Jones_0002": {
+   "turned": false,
+   "dim": false,
+   "small face": true,
+   "several faces": true
+  },
+  "Beth_Jones_0001": {
+   "turned": false,
+   "dim": false,
+   "small face": false,
+   "several faces": false
+  }
+ }
+}

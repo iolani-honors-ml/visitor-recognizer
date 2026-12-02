@@ -1,0 +1,98 @@
+{
+ "combination": "A",
+ "detect": "mtcnn",
+ "embed": "facenet-vggface2",
+ "seed": 2627,
+ "guides": [
+  "Serena Williams",
+  "Laura Bush",
+  "Jennifer Capriati",
+  "Gloria Macapagal Arroyo",
+  "Colin Powell",
+  "Junichiro Koizumi",
+  "Luiz Inacio Lula da Silva",
+  "Hugo Chavez"
+ ],
+ "per_guide": {
+  "train": 20,
+  "dev": 10,
+  "hidden": 10
+ },
+ "other_people": {
+  "background": 500,
+  "calibration": 500,
+  "dev": 500,
+  "hidden": 500
+ },
+ "per_other": 2,
+ "altered_others_per_split": 150,
+ "alteration_strength": {
+  "far_px": 40,
+  "blur_radius": 3.0,
+  "glasses_half_height": 0.11,
+  "mask_color": [
+   170,
+   190,
+   210
+  ]
+ },
+ "rows": {
+  "train": 160,
+  "background": 647,
+  "calibration": 644,
+  "dev": 1640,
+  "hidden": 1637
+ },
+ "missed_detection": {
+  "train": {
+   "plain": 0,
+   "far": 0,
+   "blur": 0,
+   "sunglasses": 0,
+   "mask": 0
+  },
+  "background": {
+   "plain": 0,
+   "far": 0,
+   "blur": 0,
+   "sunglasses": 0,
+   "mask": 0
+  },
+  "calibration": {
+   "plain": 0,
+   "far": 0,
+   "blur": 0,
+   "sunglasses": 0,
+   "mask": 0
+  },
+  "dev": {
+   "plain": 0,
+   "far": 0,
+   "blur": 0,
+   "sunglasses": 12,
+   "mask": 4
+  },
+  "hidden": {
+   "plain": 0,
+   "far": 0,
+   "blur": 0,
+   "sunglasses": 17,
+   "mask": 6
+  }
+ },
+ "slice_cutoffs": {
+  "turned_abs_yaw_min": 0.1687472275964642,
+  "dim_brightness_max": 103.80485534667969,
+  "small_face_height_max": 0.48770472407341003
+ },
+ "slice_rows_dev": {
+  "turned": 147,
+  "dim": 147,
+  "small face": 147,
+  "several faces": 110,
+  "far": 230,
+  "blur": 230,
+  "sunglasses": 222,
+  "mask": 227
+ }
+}
