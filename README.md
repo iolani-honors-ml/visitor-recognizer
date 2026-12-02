@@ -19,7 +19,7 @@ The data are precomputed face features from LFW (Labeled Faces in the Wild):
 ## Start in Colab
 
 ```python
-!git clone -q --branch v0 https://github.com/iolani-honors-ml/visitor-recognizer
+!git -c advice.detachedHead=false clone -q --depth 1 --branch v0 https://github.com/iolani-honors-ml/visitor-recognizer
 import sys; sys.path.insert(0, "visitor-recognizer")
 
 from vr import data, reference, score
